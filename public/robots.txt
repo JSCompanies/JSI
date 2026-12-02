@@ -1,4 +1,5 @@
 User-agent: *
 Disallow: /boardportal/
+Disallow: /board-meeting/
 
 Sitemap: https://justicesystemsinitiative.org/sitemap-index.xml

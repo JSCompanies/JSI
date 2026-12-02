@@ -1,8 +1,152 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Initial board meeting | Justice Systems Initiative</title>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>JSI Board Portal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;color:#172a40;background:#faf8f2;font:1.05rem/1.6 system-ui,sans-serif}header,main{max-width:54rem;margin:auto;padding:1.25rem}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #cab58a}header img{display:block;height:44px;width:auto}a{color:inherit}h1,h2{font-family:Georgia,serif;line-height:1.15}h1{font-size:clamp(2.5rem,7vw,4.5rem);margin:.5em 0 .25em}h2{margin:1.5em 0 .4em}time{font-weight:650}li{padding:.2em}main{padding-bottom:3rem}
-</style></head><body id="top"><header><a href="#top"><picture><source media="(max-width:600px)" srcset="/images/jsi-logo-stacked.png"><img src="/images/jsi-logo-wide.png" alt="Justice Systems Initiative"></picture></a><a href="/">Organization home</a></header>
-<main><h1>Initial board meeting</h1><p><time datetime="2026-12-02T18:30:00-05:00">Wednesday, December 2, 2026 · 6:30–7:30 p.m. Eastern</time></p><p>Invited participants can find joining details and board materials in their invitation.</p>
-<h2>Proposed agenda</h2><ol><li>Review the incorporator’s action on initial directors.</li><li>Record attendance and determine quorum.</li><li>Consider the bylaws and conflict-of-interest policy.</li><li>Elect officers and consider organizing resolutions.</li><li>Discuss initial priorities for the Four Pillars.</li><li>Assign follow-up actions and set the next meeting.</li></ol>
-<h2>Four Pillars</h2><ul><li>Family Justice Navigation</li><li>Bridges Initiative</li><li>Justice Tech Watch</li><li>Systems Advocacy</li></ul></main></body></html>
+/* VOICE: calm, formal, institutional; quiet confidence.
+   IDEA: a bound board book: cover band, then tabbed sections like a binder.
+   PICTURE: the JSI seal on a white plate set into a charcoal cover band, with the next meeting as the large figure.
+   COLOUR and TYPE: JSCo charcoal #2c2c2c, gold #c9a84c, ivory; Cormorant Garamond titles, Jost text, large print.
+   LAYOUT: one column, 860px, meeting card first, past meetings as dated entries. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f6f1e7,#1b1b1b);--paper:light-dark(#fffdf8,#242424);--ink:light-dark(#1f1f1f,#f1ece2);
+  --muted:light-dark(#57524a,#bdb6a8);--line:light-dark(#e2d9c5,#3a3833);--gold:#c9a84c;--deep:light-dark(#8a6c22,#e0c787);--char:#2c2c2c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.6 "Jost","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+a{color:var(--deep)}
+.cover{background:var(--char);color:#f3eee4;padding:clamp(28px,5vw,56px) max(5vw,16px) clamp(32px,5vw,60px)}
+.wrap{max-width:860px;margin:0 auto}
+.top{display:flex;flex-wrap:wrap;gap:28px;align-items:center}
+.seal{background:#fff;padding:14px 18px;flex:0 0 auto;box-shadow:0 0 0 1px rgba(201,168,76,.6),0 0 0 7px var(--char),0 0 0 8px rgba(201,168,76,.35)}
+.seal img{display:block;width:220px;height:auto}
+.cover h1{font-size:clamp(40px,6vw,58px);font-weight:500;color:#f6f1e7}
+.cover p{margin:8px 0 0;color:#cfc8ba;font-size:18px}
+.nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;padding-top:16px;border-top:1px solid rgba(201,168,76,.4)}
+.nav a{color:#e0c787;text-decoration:none;font-weight:500;padding:8px 0;min-height:44px;display:inline-flex;align-items:center}
+.nav a:hover,.nav a:focus-visible{text-decoration:underline}
+main{padding:clamp(24px,4vw,48px) max(5vw,16px) 64px}
+section{margin:0 auto 44px;max-width:860px;scroll-margin-top:16px}
+h2{font-size:clamp(32px,4.5vw,42px);margin-bottom:6px}
+.rule{width:60px;height:2px;background:var(--gold);margin:0 0 20px}
+.card{background:var(--paper);border-top:3px solid var(--gold);padding:clamp(20px,3vw,32px);box-shadow:0 1px 0 var(--line)}
+.when{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(30px,4.6vw,44px);font-weight:600;line-height:1.1;margin:4px 0 6px}
+.label{font-size:16px;font-weight:600;color:var(--deep);margin:0}
+.meta{color:var(--muted);margin:0}
+ol,ul{padding-left:1.3em;margin:10px 0 0}
+li{margin:0 0 8px}
+li::marker{color:var(--gold);font-weight:600}
+h3{font-size:27px;margin:26px 0 6px}
+.entry{border-left:3px solid var(--gold);padding:2px 0 2px 20px;margin:0 0 8px}
+details{background:var(--paper);border-top:3px solid var(--gold);padding:18px clamp(18px,3vw,28px);margin-bottom:16px}
+summary{cursor:pointer;font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;font-weight:600;min-height:44px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+summary span{font:500 16px "Jost",sans-serif;color:var(--muted)}
+summary:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px}
+.pillar{background:var(--paper);padding:20px 22px;border-left:3px solid var(--gold)}
+.pillar h3{margin:0 0 4px;font-size:25px}
+.pillar p{margin:0;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:26px max(5vw,16px) 40px;color:var(--muted);font-size:17px}
+footer .wrap p{margin:0 0 6px}
+.tag{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:22px;color:var(--deep)}
+@media(max-width:600px){body{font-size:18px}.seal img{width:180px}}
+</style>
+</head>
+<body>
+<header class="cover">
+  <div class="wrap">
+    <div class="top">
+      <div class="seal"><img alt="Justice Systems Initiative: Justice. Stewardship. Integrity." src="/images/jsi-logo-seal.png"></div>
+      <div>
+        <h1>Board Portal</h1>
+        <p>Agenda, reading and meeting record for directors and invited prospects of Justice Systems Initiative.</p>
+      </div>
+    </div>
+    <nav class="nav" aria-label="Sections">
+      <a href="#next-meeting">Next meeting</a><a href="#materials">Materials</a><a href="#past-meetings">Past meetings</a><a href="#pillars">Four pillars</a><a href="#contact">Contact</a><a href="/">Organization home</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="next-meeting">
+    <h2>Initial board meeting</h2><div class="rule"></div>
+    <div class="card">
+      <p class="label">Date to be confirmed</p>
+      <p class="when">Week of December 7, 2026</p>
+      <p class="meta">6:30 to 7:30 p.m. Eastern · Google Meet. The joining link comes with your calendar invitation.</p>
+      <h3>Proposed agenda</h3>
+      <ol>
+        <li>Review the incorporator's action on initial directors</li>
+        <li>Record attendance and determine quorum</li>
+        <li>Consider the bylaws and conflict-of-interest policy</li>
+        <li>Elect officers and consider organizing resolutions</li>
+        <li>Discuss first priorities for the four pillars</li>
+        <li>Assign follow-up actions and set the next meeting</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="materials">
+    <h2>Before the meeting</h2><div class="rule"></div>
+    <p style="margin-top:0">Please read these ahead of time. Copies come with your invitation; ask Josh if anything is missing.</p>
+    <ul>
+      <li><b>Bylaws</b> (draft for adoption)</li>
+      <li><b>Conflict-of-interest policy</b> (draft for adoption)</li>
+      <li><b>Bridges Initiative public prospectus</b></li>
+      <li><b>Community Impact and Partnership Overview</b></li>
+    </ul>
+    <p class="meta" style="margin-top:14px">The board meets quarterly, for 90 minutes at most.</p>
+  </section>
+
+  <section id="past-meetings">
+    <h2>Past meetings</h2><div class="rule"></div>
+    <details open>
+      <summary>Informational meeting <span>Thursday, November 12, 2026 · Google Meet</span></summary>
+      <h3>What we covered</h3>
+      <ul>
+        <li>JSI's mission and its four pillars</li>
+        <li>A walkthrough of the board portal: agendas, governance documents, bylaws and follow-up tracking</li>
+        <li>Bridges Initiative design: a first full-time program serving men, with support services and transportation, and a later program serving women, including women with children</li>
+        <li>Community concerns raised for future work: charge stacking, bond, private prisons, jail overcrowding and safety for people with differing needs. No policy positions were taken.</li>
+      </ul>
+      <h3>Outcomes</h3>
+      <ul>
+        <li>JSI is incorporated in North Carolina (November 2026).</li>
+        <li>The federal 501(c)(3) application will follow the first board meeting.</li>
+        <li>The vote on board roles was deferred so members could review materials and consider their roles.</li>
+      </ul>
+      <h3>Carried forward</h3>
+      <ul>
+        <li>Review the governance materials ahead of the initial board meeting</li>
+        <li>Confirm who will serve and in what role</li>
+      </ul>
+    </details>
+  </section>
+
+  <section id="pillars">
+    <h2>Four pillars</h2><div class="rule"></div>
+    <div class="pillars">
+      <div class="pillar"><h3>Family Justice Navigation</h3><p>Plain-language information and referrals for families on jail communication, visitation, court dates and appointed counsel. Navigation, not legal representation.</p></div>
+      <div class="pillar"><h3>Bridges Initiative</h3><p>Reentry stabilization: housing navigation, transportation, support services and workforce connections.</p></div>
+      <div class="pillar"><h3>Justice Tech Watch</h3><p>Public-records research and accountability on surveillance, license plate readers and government technology.</p></div>
+      <div class="pillar"><h3>Systems Advocacy</h3><p>Evidence-based policy work and community education, including pretrial accountability and access to services.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <p class="tag">Justice. Stewardship. Integrity.</p>
+    <p><b>Joshua Jai Sellers</b>, Founder · 704-718-4209 · jsi.cleveland@gmail.com</p>
+    <p>For directors and invited prospects. Please don't forward.</p>
+  </div>
+</footer>
+</body>
+</html>
